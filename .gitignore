@@ -1,0 +1,16 @@
+# Ignorar carpetas pesadas de Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Ignorar archivos temporales de Flutter
+mobile_app/heart_app/.dart_tool/
+mobile_app/heart_app/.idea/
+mobile_app/heart_app/build/
+mobile_app/heart_app/android/.gradle
+
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
+
+# ¡OJO! NO ponemos *.csv aquí, así que el CSV SÍ se subirá.
